@@ -1,0 +1,11 @@
+fecha,cliente,monto,hora,mov,ubic,p,nivel
+29/11/2026 19:33,Cliente A,120.0,10,2,Habitual,0.00031,Bajo
+29/11/2026 19:33,Cliente B,4500.0,3,12,Otro país,0.997448,Alto
+29/11/2026 19:33,Cliente C,850.0,14,3,Habitual,0.001237,Bajo
+29/11/2026 19:33,Cliente D,3500.0,22,7,Otra ciudad,0.678534,Medio
+29/11/2026 19:33,Cliente E,5200.0,2,4,Habitual,0.132886,Bajo
+29/11/2026 19:33,Cliente F,300.0,9,1,Habitual,0.00031,Bajo
+29/11/2026 19:33,Cliente G,3800.0,1,8,Otra ciudad,0.938262,Alto
+29/11/2026 19:33,Cliente H,60.0,16,2,Habitual,0.00031,Bajo
+29/11/2026 19:33,Cliente I,1500.0,23,11,Otro país,0.90799,Alto
+29/11/2026 19:33,Cliente J,200.0,12,3,Otra ciudad,0.003279,Bajo
